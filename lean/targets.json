@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-061859-2BD6-CubicRemovableMatchingOutsideSpanningTree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b8f6a2d5fc5ed5d0735bae88529156a0c8588f3321ca3a041030c231c2bf1e20",
+      "source": {
+        "revision": "786fd200898b03615c8fae9b96d8e83500dcba05",
+        "path": "README.md",
+        "sha256": "8d9957689623f9465b6b4ef9a1501aaa7c48956e8ea162f05c9fab606525038b",
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 5, Observation 3.1",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "A spanning tree with $\\ell$ leaves in a cubic graph of order $n$ has an edge-disjoint removable matching of size $n/2+1-\\ell$.",
+          "title": "Matching outside a spanning tree of a cubic graph",
+          "value": "This result supplies the precise graph-theoretic assertion stated in observation 3.1."
+        },
+        "zh": {
+          "statement": "对 $n$ 阶三正则图中有 $\\ell$ 个叶的任一生成树，存在大小为 $n/2+1-\\ell$ 且与生成树边不交的可移除匹配。",
+          "title": "三正则图中生成树之外的匹配",
+          "value": "该条核对原文给出的图论结论及其量词。"
+        }
+      }
+    }
+  }
 }
