@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "In a four-vertex star tree inside the complete graph there are three leaves, and the claimed size is zero.",
+      "clause": "source-claim",
+      "conclusion": "The matching is removable, disjoint from the tree, and has exactly half the order plus one minus the leaf count edges.",
+      "definitions": "Leaves have degree one in the tree. Disjointness compares the chosen edge set with the tree edge finset.",
+      "dependencies": "The nontrivial path components of the complementary graph provide the selected edges. Their count follows from the degree sum.",
+      "hypotheses": "The tree is connected and acyclic on the full vertex set and is a subgraph of the original graph.",
+      "nonvacuity": "For a four-vertex path tree in the complete graph, the claimed size is one and an edge outside the path supplies it.",
+      "quantifiers": "Each spanning tree of each finite cubic graph is admissible, and a matching is chosen after the tree.",
+      "scope_and_credit": "Observation 3.1 states the exact existence claim and the argument uses preservation of the given spanning tree.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7f5c21e86c5229e05d639b45e15a1fe43be0665ac82406af13ba90da16358f57",
+  "repository": "lean4human/L4H-20261214-061859-2BD6-CubicRemovableMatchingOutsideSpanningTree",
+  "reviewer_operation": "site-review-N6XGBev0f8gKb46jIDpJXPQnZ5Eja1LlCP5tnBedjyk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each spanning tree of each finite cubic graph is admissible, and a matching is chosen after the tree. Leaves have degree one in the tree. Disjointness compares the chosen edge set with the tree edge finset. The tree is connected and acyclic on the full vertex set and is a subgraph of the original graph. The matching is removable, disjoint from the tree, and has exactly half the order plus one minus the leaf count edges. In a four-vertex star tree inside the complete graph there are three leaves, and the claimed size is zero. For a four-vertex path tree in the complete graph, the claimed size is one and an edge outside the path supplies it.",
+  "source_digest": "8d9957689623f9465b6b4ef9a1501aaa7c48956e8ea162f05c9fab606525038b",
+  "target_id": "proposition"
+}
